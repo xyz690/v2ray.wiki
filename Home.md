@@ -16,5 +16,5 @@
 
 ## V2Ray客户端使用教程
 
-[V2RayN使用教程](https://github.com/xyz690/v2ray/wiki/V2RayN使用教程)
+[V2Ray客户端使用教程](https://github.com/xyz690/v2ray/wiki/V2Ray客户端使用教程)
 
