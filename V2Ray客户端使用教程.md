@@ -8,7 +8,7 @@
 
 **下载方式一：网盘(直接解压可用)**
 
-【v2rayN】：[https://cloud.degoo.com/share/5jKhMaSgMFZvEqfxApTMzw](https://cloud.degoo.com/share/5jKhMaSgMFZvEqfxApTMzw)
+【v2rayN】：[https://cloud.degoo.com/share/f-Vljc2ZjhmcPyHbi5Pw0A](https://cloud.degoo.com/share/f-Vljc2ZjhmcPyHbi5Pw0A)
 
 解压【【【点击v2rayN.exe启动】】】
 
