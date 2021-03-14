@@ -34,15 +34,13 @@
 
 客户端的配置需要根据你的服务端进行相应的配置，因为你的服务端协议可能是vmess等。
 
-如果你的服务端配置是协议vmess，则配置如下：（**这里传输协议把tcp改为kcp，伪装协议改为kcp**）
+如果你的服务端配置是协议vmess，则配置如下：
 
-
-
-![15.png](https://www.itblogcn.com/wp-content/uploads/2020/04/img_5ea112995ff23.png)
+![15.png](https://cdn.jsdelivr.net/gh/xyz690/cloudimg@main/data/img_5ea112995ff23.png)
 
 保存后，右键电脑右下角 <font color='cornflowerblue'>V</font> 图标
 
-![img](https://www.itblogcn.com/wp-content/uploads/2020/04/img_5ea112837dc1f.png)
+![img](https://cdn.jsdelivr.net/gh/xyz690/cloudimg@main/data/img_5ea112837dc1f.png)
 
 **(✪ω✪)**
 
@@ -92,6 +90,6 @@ Debian、Ubantu、CentOS等电脑桌面发行版（不能完全通用，可以�
 
 打开浏览器，访问`www.google.com`，如下：
 
-![16.png](https://www.itblogcn.com/wp-content/uploads/2020/04/img_5ea10e5244462-300x154.png)
+![16.png](https://cdn.jsdelivr.net/gh/xyz690/cloudimg@main/data/img_5ea10e5244462-300x154.png)
 
 v2ray搭建教程到此结束，祝大家春风得意！
