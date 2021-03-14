@@ -8,21 +8,21 @@
 
 **下载方式一：网盘(直接解压可用)**
 
-【v2ray-windows-64.exe】：[https://cloud.degoo.com/share/uJWFAUsuO3fbBe](https://cloud.degoo.com/share/uJWFAUsuO3fbBe)
+【v2rayN】：[https://cloud.degoo.com/share/5jKhMaSgMFZvEqfxApTMzw](https://cloud.degoo.com/share/5jKhMaSgMFZvEqfxApTMzw)
 
 解压【【【点击v2rayN.exe启动】】】
 
 **下载方式二：GitHub**
 
-客户端：下载[v2rayN.zip](https://github.com/2dust/v2rayN/releases/download/3.19/v2rayN.zip)
+客户端：下载[v2rayN.zip](https://github.com/2dust/v2rayN/releases/download/3.29/v2rayN.zip)
 
-【[v2rayN-v2rayN.exe-Github Release](https://github.com/2dust/v2rayN/releases)】 [https://github.com/2dust/v2rayN/releases](https://github.com/2dust/v2rayN/releases)
+【[v2rayN.exe Github Releases](https://github.com/2dust/v2rayN/releases)】 [https://github.com/2dust/v2rayN/releases/download/3.29/v2rayN.zip](https://github.com/2dust/v2rayN/releases/download/3.29/v2rayN.zip)
 
-内核：下载`v2ray-windows-64.zip`文件，注意版本和上面服务端版本要一致！！！
+内核：下载`v2ray-windows-64.zip`文件
 
-【[v2ray-windows-64.zip Github Release](https://github.com/v2ray/v2ray-core/releases/tag/v4.25.0)】 [https://github.com/v2ray/v2ray-core/releases/tag/v4.25.0](https://github.com/v2ray/v2ray-core/releases/tag/v4.25.0)
+【[v2ray-windows-64.zip Github Releases](https://github.com/v2ray/v2ray-core/releases)】 [https://github.com/v2fly/v2ray-core/releases/download/v4.31.0/v2ray-windows-64.zip](https://github.com/v2fly/v2ray-core/releases/download/v4.31.0/v2ray-windows-64.zip)
 
-对`v2ray-windows-64.zip` 和 v2rayN 进行解压，然后将 v2rayN 目录下所有文件复制到`v2ray-windows-64`解压后的目录，即两个下载好的文件需要在同一目录。
+对`v2ray-windows-64.zip` 和 `v2rayN`进行解压，然后将 `v2rayN` 目录下所有文件复制到`v2ray-windows-64`解压后的目录，即两个下载好的文件需要在同一目录。
 
 【【【点击**v2rayN.exe**启动】】】
 
@@ -38,11 +38,11 @@
 
 
 
-![15.png](https://raw.githubusercontent.com/xyz690/cloudimg/main/data/img_5ea112995ff23.png)
+![15.png](https://www.itblogcn.com/wp-content/uploads/2020/04/img_5ea112995ff23.png)
 
 保存后，右键电脑右下角 <font color='cornflowerblue'>V</font> 图标
 
-![img](https://raw.githubusercontent.com/xyz690/cloudimg/main/data/img_5ea112837dc1f.png)
+![img](https://www.itblogcn.com/wp-content/uploads/2020/04/img_5ea112837dc1f.png)
 
 **(✪ω✪)**
 
@@ -50,11 +50,11 @@
 
 **下载方式一：网盘(APK直接安装)**
 
-【APK】：[https://cloud.degoo.com/share/8WRnSeIyS3uJnK](https://cloud.degoo.com/share/8WRnSeIyS3uJnK)
+【APK】：[https://cloud.degoo.com/share/msgcYbsWQVoz2EIbSXr5bw](https://cloud.degoo.com/share/msgcYbsWQVoz2EIbSXr5bw)
 
 **下载方式二：GitHub**
-需要你去网上找设备相应的CPU架构并进行选择下载：
-[https://github.com/2dust/v2rayNG/releases](https://github.com/2dust/v2rayNG/releases)
+一般手机是arm架构，我就直接给出对应客户端了，其他架构需要你去网上找设备相应的CPU架构并进行选择下载：
+【[v2rayNG  Github Releases](https://github.com/2dust/v2rayNG/releases)】[https://github.com/2dust/v2rayNG/releases/download/1.4.13/v2rayNG_1.4.13_arm64-v8a.apk](https://github.com/2dust/v2rayNG/releases/download/1.4.13/v2rayNG_1.4.13_arm64-v8a.apk)
 
 **使用方法:**
 
@@ -85,3 +85,13 @@ Debian、Ubantu、CentOS等电脑桌面发行版（不能完全通用，可以�
 ### IOS v2ray客户端：
 
 需要国外账号，推荐shadow（小火箭）rocket，quantumult（圈），kitsunebi
+
+------
+
+## 测试
+
+打开浏览器，访问`www.google.com`，如下：
+
+![16.png](https://www.itblogcn.com/wp-content/uploads/2020/04/img_5ea10e5244462-300x154.png)
+
+v2ray搭建教程到此结束，祝大家春风得意！
