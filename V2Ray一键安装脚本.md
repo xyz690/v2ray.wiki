@@ -1,76 +1,72 @@
 支持 V2Ray 绝大多数传输协议，WebSocket + TLS，HTTP/2，Shadowsocks，动态端口，集成 BBR 和锐速优化等。
-  
+
   ## 前言
-  
+
   V2Ray 官网：[https://www.v2ray.com](https://www.v2ray.com/)
-  
+
   V2Ray 是一个于 Shadowsocks 之后非常好用的代理软件，但是由于 V2Ray 的配置略复杂，GUI 客户端不完善，所以 V2Ray 并没有像 Shadowsocks 在科学上网人群之中那么流行。
   不过我想，像我这种小小白萌新，更需要的是一个好用的一键安装脚本……
   所以，此脚本是为了方便像我这种小小白萌新更加容易去使用 V2Ray，配置 V2Ray。希望对你有帮助 ^_^
-  
+
   > 如果你是毫无经验的小白，搭建 V2Ray 请看此教程：[V2Ray搭建详细图文教程](https://github.com/xyz690/v2ray/wiki/V2Ray搭建详细图文教程)
-  
+
   ## 这是一个提示
-  
-  真是无聊，折腾啥啊。如果你担心 IP 被墙，建议买个 [搬瓦工 Just My Socks ](https://justmysocks.xyz/buy-justmysocks/)先凑合用着就可以了，**被墙自动换 IP，无须担心 IP 被墙！**Just My Socks 是搬瓦工出品的代理服务，质量可靠，优质 CN2 GIA 线路，并且支持退款，放心无忧。
-  
-  想要搭建 V2Ray，就必须要拥有一台 VPS。
-  
-  我们**推荐使用**：[搬瓦工（Bandwagon Host）](https://bwh88.net/aff.php?aff=64104) VPS 来搭建 V2Ray，搬瓦工是一个对中国用户极度友好的 VPS 商家，有香港，CN2 GIA 等线路，支持支付宝付款，当然也是支持退款的！
-  
-  **搬瓦工注册教程：**[搬瓦工注册教程](https://www.itblogcn.com/article/bwg-register.html)
-  
-  **查看搬瓦工全部在售套餐：**[搬瓦工在售CN2 GIA-E、CN2、KVM、中国香港CN2 GIA套餐实时在售列表](https://www.itblogcn.com/bwg/index.html)
-  
+
+​     真是无聊，折腾啥啊。如果你担心 IP 被墙，建议买个 [搬瓦工 Just My Socks ](https://justmysocks.xyz/buy-justmysocks/)先凑合用着就可以了，**被墙自动换 IP，无须担心 IP 被墙！**Just My Socks 是搬瓦工出品的代理服务，质量可靠，优质 CN2 GIA 线路，并且支持退款，放心无忧。
+
+​     想要搭建 V2Ray，就必须要拥有一台 VPS。
+
+​     我们**推荐使用**：[搬瓦工（Bandwagon Host）](https://bwh88.net/aff.php?aff=64104) VPS 来搭建 V2Ray，搬瓦工是一个对中国用户极度友好的 VPS 商家，有香港，CN2 GIA 等线路，支持支付宝付款，当然也是支持退款的！
+
+ **搬瓦工注册教程：**[搬瓦工注册教程](https://www.itblogcn.com/article/bwg-register.html)
+
+ **查看搬瓦工全部在售套餐：**[搬瓦工在售CN2 GIA-E、CN2、KVM、中国香港CN2 GIA套餐实时在售列表](https://www.itblogcn.com/bwg/index.html)
+
   ## 温馨提示
-  
-  1. xinyTTP/2 除外)
-  
-  2. 支持 屏蔽广告
-  
-  3. 支持 配置 Shadowsocks
-  
-  4. 支持 下载客户端配置文件 (不用 Xshell 也可以下载)
-  
-  5. 客户端配置文件同时支持 SOCKS 和 HTTP
-  
-  6. 支持 生成 V2Ray 配置二维码链接 (仅适用部分客户端)
-  
-  7. 支持 生成 V2Ray 配置信息链接
-  
-  8. 支持 生成 Shadowsocks 配置二维码链接
-  
-  9. 支持修改 V2Ray 传输协议
-  
-  10. 支持修改 V2Ray 端口
-  
-  11. 支持修改 动态端口
-  
-  12. 支持修改 用户ID
-  
-  13. 支持修改 TLS 域名
-  
-  14. 支持修改 Shadowsocks 端口
-  
-  15. 支持修改 Shadowsocks 密码
-  
-  16. 支持修改 Shadowsocks 加密协议
-  
-  17. 自动启用 BBR 优化 (如果内核支持)
-  
-  18. 集成可选安装 BBR (by teddysun.com)
-  
-  19. 集成可选安装 锐速 (by moeclub.org)
-  
-  20. 一键 查看运行状态 / 查看配置信息 / 启动 / 停止 / 重启 / 更新 / 卸载 / 等等…
-  
-  21. 人性化向导 & 纯净安装 & 卸载彻底
-  
-      
-  
-  哈哈哈..我故意要写够 23 条的。说着当然，脚本肯定都会有如上所说的功能。
-  
-  
+
+>   1. xinyTTP/2 除外)
+>   
+>   2. 支持 屏蔽广告
+>   
+>   3. 支持 配置 Shadowsocks
+>   
+>   4. 支持 下载客户端配置文件 (不用 Xshell 也可以下载)
+>   
+>   5. 客户端配置文件同时支持 SOCKS 和 HTTP
+>   
+>   6. 支持 生成 V2Ray 配置二维码链接 (仅适用部分客户端)
+>   
+>   7. 支持 生成 V2Ray 配置信息链接
+>   
+>   8. 支持 生成 Shadowsocks 配置二维码链接
+>   
+>   9. 支持修改 V2Ray 传输协议
+>   
+>   10. 支持修改 V2Ray 端口
+>   
+>   11. 支持修改 动态端口
+>   
+>   12. 支持修改 用户ID
+>   
+>   13. 支持修改 TLS 域名
+>   
+>   14. 支持修改 Shadowsocks 端口
+>   
+>   15. 支持修改 Shadowsocks 密码
+>   
+>   16. 支持修改 Shadowsocks 加密协议
+>   
+>   17. 自动启用 BBR 优化 (如果内核支持)
+>   
+>   18. 集成可选安装 BBR (by teddysun.com)
+>   
+>   19. 集成可选安装 锐速 (by moeclub.org)
+>   
+>   20. 一键 查看运行状态 / 查看配置信息 / 启动 / 停止 / 重启 / 更新 / 卸载 / 等等…
+>   
+>   21. 人性化向导 & 纯净安装 & 卸载彻底
+>   
+>
 
 ## 安装 V2Ray
 
@@ -96,17 +92,17 @@ bash <(curl -s -L https://git.io/v2ray.sh)
 选择端口，如果没有特别的需求，使用默认的端口即可，直接回车
 是否屏蔽广告，除非你真的需要，一般来说，直接回车即可
 
-![安装 V2Ray](https://raw.githubusercontent.com/xyz690/cloudimg/main/data/68747470733a2f2f692e6c6f6c692e6e65742f323031392f30312f30352f356333303532323463666530352e6a7067.jpg)
+![安装 V2Ray](https://cdn.jsdelivr.net/gh/xyz690/cloudimg@main/data/68747470733a2f2f692e6c6f6c692e6e65742f323031392f30312f30352f356333303532323463666530352e6a7067.jpg)
 
 是否配置 Shadowsocks ，如果不需要就直接回车，否则就输入 Y 回车
 Shadowsocks 端口，密码，加密方式这些东西自己看情况配置即可，我个人当然是全部直接回车。。
 OK，按回车继续
 
-![配置 Shadowsocks](https://raw.githubusercontent.com/xyz690/cloudimg/main/data/68747470733a2f2f692e6c6f6c692e6e65742f323031392f30312f30352f356333303532323461643131632e6a7067.jpg)
+![配置 Shadowsocks](https://cdn.jsdelivr.net/gh/xyz690/cloudimg@main/data/68747470733a2f2f692e6c6f6c692e6e65742f323031392f30312f30352f356333303532323461643131632e6a7067.jpg)
 
 安装信息，如果确保没有什么问题了，按回车继续
 
-![安装信息](https://raw.githubusercontent.com/xyz690/cloudimg/main/data/68747470733a2f2f692e6c6f6c692e6e65742f323031392f30312f30352f356333303532323438636133652e6a7067.jpg)
+![安装信息](https://cdn.jsdelivr.net/gh/xyz690/cloudimg@main/data/68747470733a2f2f692e6c6f6c692e6e65742f323031392f30312f30352f356333303532323438636133652e6a7067.jpg)
 
 (备注，安装信息会因你的配置而变化..不用在乎这截图)
 (备注，由于我懒…脚本显示的一些信息可能会跟上面的截图有少许不同，但实际上都是很简单明了的)
@@ -115,7 +111,7 @@ OK，按回车继续
 
 OK，此时 V2Ray 已经安装完成了。
 
-![V2Ray 安装完成](https://raw.githubusercontent.com/xyz690/cloudimg/main/data/68747470733a2f2f692e6c6f6c692e6e65742f323031392f30312f30352f356333303532323462626437352e6a7067.jpg)
+![V2Ray 安装完成](https://cdn.jsdelivr.net/gh/xyz690/cloudimg@main/data/68747470733a2f2f692e6c6f6c692e6e65742f323031392f30312f30352f356333303532323462626437352e6a7067.jpg)
 
 如上图所示，V2Ray 配置信息，Shadowsocks 配置信息都有了
 如果你使用过 Shadowsocks ，那么现在你可以测试一下 Shadowsocks 配置了，看看是否能正常使用。
@@ -124,99 +120,13 @@ OK，此时 V2Ray 已经安装完成了。
 
 ## V2Ray 客户端使用教程
 
-暂停一下，我想，看这篇的孩子多数都是萌新，由于 V2Ray 已经安装完成了，所以此时你应该尝试使用 V2Ray 来连接上真正的互联网了。
-
-**各平台的v2ray客户端地址：**
-
-(✪ω✪)
-
-### Windows v2ray客户端：
-
-**下载方式一：网盘(直接解压可用)**
-
-【v2ray-windows-64.exe】：[https://cloud.degoo.com/share/uJWFAUsuO3fbBe](https://cloud.degoo.com/share/uJWFAUsuO3fbBe)
-
-解压【【【点击v2rayN.exe启动】】】
-
-**下载方式二：GitHub**
-
-客户端：下载[v2rayN.zip](https://github.com/2dust/v2rayN/releases/download/3.19/v2rayN.zip)
-
-【[v2rayN-v2rayN.exe-Github Release](https://github.com/2dust/v2rayN/releases)】 [https://github.com/2dust/v2rayN/releases](https://github.com/2dust/v2rayN/releases)
-
-内核：下载`v2ray-windows-64.zip`文件，注意版本和上面服务端版本要一致！！！
-
-【[v2ray-windows-64.zip Github Release](https://github.com/v2ray/v2ray-core/releases/tag/v4.25.0)】 [https://github.com/v2ray/v2ray-core/releases/tag/v4.25.0](https://github.com/v2ray/v2ray-core/releases/tag/v4.25.0)
-
-对`v2ray-windows-64.zip` 和 v2rayN 进行解压，然后将 v2rayN 目录下所有文件复制到`v2ray-windows-64`解压后的目录，即两个下载好的文件需要在同一目录。
-
-【【【点击**v2rayN.exe**启动】】】
-
-注意电脑右下角 <font color='cornflowerblue'>V</font> 图标，双击图标，点右上角 **服务器** ，添加[VMess]服务器。
-
-(*^▽^*)(*^▽^*)(*^▽^*)(*^▽^*)(*^▽^*)(*^▽^*)
-
-**进行配置:**
-
-客户端的配置需要根据你的服务端进行相应的配置，因为你的服务端协议可能是vmess等。
-
-如果你的服务端配置是协议vmess，则配置如下：（**这里传输协议把tcp改为kcp，伪装协议改为kcp**）
-
-
-
-![15.png](https://raw.githubusercontent.com/xyz690/cloudimg/main/data/img_5ea112995ff23.png)
-
-保存后，右键电脑右下角 <font color='cornflowerblue'>V</font> 图标
-
-![img](https://raw.githubusercontent.com/xyz690/cloudimg/main/data/img_5ea112837dc1f.png)
-
-**(✪ω✪)**
-
-### Android v2ray客户端：
-
-**下载方式一：网盘(APK直接安装)**
-
-【APK】：[https://cloud.degoo.com/share/8WRnSeIyS3uJnK](https://cloud.degoo.com/share/8WRnSeIyS3uJnK)
-
-**下载方式二：GitHub**
-需要你去网上找设备相应的CPU架构并进行选择下载：
-[https://github.com/2dust/v2rayNG/releases](https://github.com/2dust/v2rayNG/releases)
-
-**使用方法:**
-
-```javascript
-(1）打开 v2rayNG APP
-(2）点击右上角 + 号
-(3）选择 手动输入[Vmess]
-(4）别名随意，地址(填服务器外网IP地址)，端口(你设置的V2Ray端口)，用户ID，额外ID:0，加密方式:auto，其他设置默认
-(5）右上角 √ 保存
-(6）右下角 V图标 点击启动.
-(7）打开浏览器试试吧
-```
-
-**(✪ω✪)**
-
-### MacOS v2ray客户端:
-
-[https://github.com/Cenmrev/V2RayX/releases](https://github.com/Cenmrev/V2RayX/releases)
-
-**(✪ω✪)**
-
-### Linux内核 v2ray客户端：
-
-Debian、Ubantu、CentOS等电脑桌面发行版（不能完全通用，可以尝试一下）
-[https://github.com/jiangxufeng/v2rayL/releases](https://github.com/jiangxufeng/v2rayL/releases)
-**(✪ω✪)**
-
-### IOS v2ray客户端：
-
-需要国外账号，推荐shadow（小火箭）rocket，quantumult（圈），kitsunebi
+V2Ray 客户端链接使用教程：[V2Ray 客户端使用教程](https://github.com/xyz690/v2ray/wiki/V2Ray%E5%AE%A2%E6%88%B7%E7%AB%AF%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B)
 
 ## V2Ray 管理面板
 
 现在可以尝试一下输入 `v2ray` 回车，即可管理 V2Ray
 
-![V2Ray 管理面板](https://raw.githubusercontent.com/xyz690/cloudimg/main/data/68747470733a2f2f692e6c6f6c692e6e65742f323031392f30312f30352f356333303532323463363036652e6a7067.jpg)
+![V2Ray 管理面板](https://cdn.jsdelivr.net/gh/xyz690/cloudimg@main/data/68747470733a2f2f692e6c6f6c692e6e65742f323031392f30312f30352f356333303532323463363036652e6a7067.jpg)
 
 ## TCP 阻断
 
@@ -288,11 +198,11 @@ mKCP 这个东东其实就是 KCP 协议，反正你知道是能提速的就行�
 输入 `v2ray tg` 即可配置 TG 专用代理
 配置 Telegram MTProto~~
 
-![配置Telegram MTProto](https://raw.githubusercontent.com/xyz690/cloudimg/main/data/68747470733a2f2f692e6c6f6c692e6e65742f323031392f30312f30352f356333303532323438656137342e6a7067.jpg)
+![配置Telegram MTProto](https://cdn.jsdelivr.net/gh/xyz690/cloudimg@main/data/68747470733a2f2f692e6c6f6c692e6e65742f323031392f30312f30352f356333303532323438656137342e6a7067.jpg)
 
 ~~Telegram MTProto 配置信息~~
 
-![Telegram MTProto 配置信息](https://raw.githubusercontent.com/xyz690/cloudimg/main/data/68747470733a2f2f692e6c6f6c692e6e65742f323031392f30312f30352f356333303532323438613130662e6a7067.jpg)
+![Telegram MTProto 配置信息](https://cdn.jsdelivr.net/gh/xyz690/cloudimg@main/data/68747470733a2f2f692e6c6f6c692e6e65742f323031392f30312f30352f356333303532323438613130662e6a7067.jpg)
 
 ## V2Ray 多用户
 
