@@ -80,7 +80,11 @@
 
 准备好你的服务器，确认账号（一般是root）和密码，系统建议Centos7 ×64
 
-> SSH链接服务器软件链接（打开较慢耐心等待）：[https://cloud.degoo.com/share/Q26mfIizv30wRn](https://cloud.degoo.com/share/Q26mfIizv30wRn)
+> SSH链接服务器软件链接（打开较慢耐心等待）：
+>
+> 下载地址一：[https://cloud.degoo.com/share/Q26mfIizv30wRn](https://cloud.degoo.com/share/Q26mfIizv30wRn)
+>
+> 下载地址二：[https://github.com/xyz690/cloudimg/releases/download/v1.2/SSH.zip](https://github.com/xyz690/cloudimg/releases/download/v1.2/SSH.zip)
 
 ### 手机端JuiceSSH使用教程
 
