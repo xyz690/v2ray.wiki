@@ -8,7 +8,7 @@
 
 **下载方式一：网盘(直接解压可用)**
 
-【v2rayN】：[https://cloud.degoo.com/share/f-Vljc2ZjhmcPyHbi5Pw0A](https://cloud.degoo.com/share/f-Vljc2ZjhmcPyHbi5Pw0A)
+【v2rayN】：[https://cloud.degoo.com/share/f-Vljc2ZjhmcPyHbi5Pw0A](https://cloud.degoo.com/share/f-Vljc2ZjhmcPyHbi5Pw0A) 或 [https://github.com/xyz690/cloudimg/blob/main/data/v2rayN-3.29.zip](https://github.com/xyz690/cloudimg/blob/main/data/v2rayN-3.29.zip)
 
 解压【【【点击v2rayN.exe启动】】】
 
@@ -48,7 +48,7 @@
 
 **下载方式一：网盘(APK直接安装)**
 
-【APK】：[https://cloud.degoo.com/share/msgcYbsWQVoz2EIbSXr5bw](https://cloud.degoo.com/share/msgcYbsWQVoz2EIbSXr5bw)
+【APK】：[https://cloud.degoo.com/share/msgcYbsWQVoz2EIbSXr5bw](https://cloud.degoo.com/share/msgcYbsWQVoz2EIbSXr5bw) 或 [https://github.com/xyz690/cloudimg/blob/main/data/v2rayNG_1.4.13_arm64-v8a.apk](https://github.com/xyz690/cloudimg/blob/main/data/v2rayNG_1.4.13_arm64-v8a.apk)
 
 **下载方式二：GitHub**
 一般手机是arm架构，我就直接给出对应客户端了，其他架构需要你去网上找设备相应的CPU架构并进行选择下载：
