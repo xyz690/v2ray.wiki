@@ -16,7 +16,7 @@
 
 ​     想要搭建 V2Ray，就必须要拥有一台 VPS。
 
-​     我们**推荐使用**：[搬瓦工（Bandwagon Host）](https://bwh88.net/aff.php?aff=64104) VPS 来搭建 V2Ray，搬瓦工是一个对中国用户极度友好的 VPS 商家，有香港，CN2 GIA 等线路，支持支付宝付款，当然也是支持退款的！
+​     我们**推荐使用**：[搬瓦工（Bandwagon Host）](https://bwh81.net/aff.php?aff=64104) VPS 来搭建 V2Ray，搬瓦工是一个对中国用户极度友好的 VPS 商家，有香港，CN2 GIA 等线路，支持支付宝付款，当然也是支持退款的！
 
  **搬瓦工注册教程：**[搬瓦工注册教程](https://www.itblogcn.com/article/bwg-register.html)
 
