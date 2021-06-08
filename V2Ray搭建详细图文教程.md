@@ -40,7 +40,7 @@
 ## 购买一个VPS
 
 想要搭建 V2Ray， 拥有一个 VPS 是必需的。
-我们推荐使用：[搬瓦工（Bandwagon Host）](https://bwh88.net/aff.php?aff=64104) VPS 来搭建 V2Ray，搬瓦工是一个对中国用户极度友好的 VPS 商家，有香港，CN2 GIA 等线路，支持支付宝付款，当然也是支持退款的！
+我们推荐使用：[搬瓦工（Bandwagon Host）](https://bwh81.net/aff.php?aff=64104) VPS 来搭建 V2Ray，搬瓦工是一个对中国用户极度友好的 VPS 商家，有香港，CN2 GIA 等线路，支持支付宝付款，当然也是支持退款的！
 
 **搬瓦工注册教程：**[搬瓦工注册教程](https://www.itblogcn.com/article/bwg-register.html)
 
@@ -59,14 +59,14 @@
 
 |                      方案                      | CPU  | 内存 | 硬盘 |   带宽   | 流量/月 |            机房            |                        价格                         |                        购买                        |
 | :--------------------------------------------: | :--: | :--: | :--: | :------: | :-----: | :------------------------: | :-------------------------------------------------: | :------------------------------------------------: |
-|   **<font color='red'>CN2 (最便宜)</font>**    | 1核  | 1GB  | 20GB |  1Gbps   |   1TB   | 洛杉矶 电信CN2 联通双直连  |       **<font color='red'>$49.99/年</font>**        | [购买](https://bwh88.net/aff.php?aff=64104&pid=57) |
-|                      CN2                       | 1核  | 2GB  | 40GB |  1Gbps   |   2TB   | 洛杉矶 电信CN2 联通双直连  |                $52.99/半年 $99.99/年                | [购买](https://bwh88.net/aff.php?aff=64104&pid=58) |
-|                      CN2                       | 2核  |  4G  | 80GB |  1Gbps   |   3TB   | 洛杉矶 电信CN2 联通双直连  |               $59.99/半年 $199.99/年                | [购买](https://bwh88.net/aff.php?aff=64104&pid=59) |
-| **<font color='red'>CN2 GIA-E(最推荐)</font>** | 2核  | 1GB  | 20GB | 2.5Gbps  |   1TB   | 日本或洛杉矶 电信CN2 GIA-E | **<font color='red'>$49.99/季度 $169.99/年</font>** | [购买](https://bwh88.net/aff.php?aff=64104&pid=87) |
-|                 **CN2 GIA-E**                  | 3核  | 2GB  | 40GB | 2.5Gbps  |   2TB   | 日本或洛杉矶 电信CN2 GIA-E |               $89.99/季度 $299.99/年                | [购买](https://bwh88.net/aff.php?aff=64104&pid=88) |
-|                   CN2 GIA-E                    | 4核  |  4G  | 80GB | 2.5 Gbps |   3TB   | 日本或洛杉矶 电信CN2 GIA-E |                $149/季度 $549.99/年                 | [购买](https://bwh88.net/aff.php?aff=64104&pid=89) |
-|                       HK                       | 2核  | 2GB  | 40GB |  1Gbps   |  0.5TB  |      香港 电信CN2 GIA      |                $89.99/月 $899.99/年                 | [购买](https://bwh88.net/aff.php?aff=64104&pid=95) |
-|                       HK                       | 4核  | 4GB  | 80GB |  1Gbps   |   1TB   |      香港 电信CN2 GIA      |               $155.99/月 $1559.99/年                | [购买](https://bwh88.net/aff.php?aff=64104&pid=96) |
+|   **<font color='red'>CN2 (最便宜)</font>**    | 1核  | 1GB  | 20GB |  1Gbps   |   1TB   | 洛杉矶 电信CN2 联通双直连  |       **<font color='red'>$49.99/年</font>**        | [购买](https://bwh81.net/aff.php?aff=64104&pid=57) |
+|                      CN2                       | 1核  | 2GB  | 40GB |  1Gbps   |   2TB   | 洛杉矶 电信CN2 联通双直连  |                $52.99/半年 $99.99/年                | [购买](https://bwh81.net/aff.php?aff=64104&pid=58) |
+|                      CN2                       | 2核  |  4G  | 80GB |  1Gbps   |   3TB   | 洛杉矶 电信CN2 联通双直连  |               $59.99/半年 $199.99/年                | [购买](https://bwh81.net/aff.php?aff=64104&pid=59) |
+| **<font color='red'>CN2 GIA-E(最推荐)</font>** | 2核  | 1GB  | 20GB | 2.5Gbps  |   1TB   | 日本或洛杉矶 电信CN2 GIA-E | **<font color='red'>$49.99/季度 $169.99/年</font>** | [购买](https://bwh81.net/aff.php?aff=64104&pid=87) |
+|                 **CN2 GIA-E**                  | 3核  | 2GB  | 40GB | 2.5Gbps  |   2TB   | 日本或洛杉矶 电信CN2 GIA-E |               $89.99/季度 $299.99/年                | [购买](https://bwh81.net/aff.php?aff=64104&pid=88) |
+|                   CN2 GIA-E                    | 4核  |  4G  | 80GB | 2.5 Gbps |   3TB   | 日本或洛杉矶 电信CN2 GIA-E |                $149/季度 $549.99/年                 | [购买](https://bwh81.net/aff.php?aff=64104&pid=89) |
+|                       HK                       | 2核  | 2GB  | 40GB |  1Gbps   |  0.5TB  |      香港 电信CN2 GIA      |                $89.99/月 $899.99/年                 | [购买](https://bwh81.net/aff.php?aff=64104&pid=95) |
+|                       HK                       | 4核  | 4GB  | 80GB |  1Gbps   |   1TB   |      香港 电信CN2 GIA      |               $155.99/月 $1559.99/年                | [购买](https://bwh81.net/aff.php?aff=64104&pid=96) |
 
 搬瓦工在售套餐有近30款，上面只是本站从中挑选的一些。如果这些都不能满足您的需要，可以前往查看搬瓦工全部在售套餐：《[搬瓦工在售CN2 GIA-E、CN2、KVM、中国香港CN2 GIA套餐实时在售列表](https://www.itblogcn.com/bwg/index.html)》，从里面挑选自己需要的进行购买。
 
