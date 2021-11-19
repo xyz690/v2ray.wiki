@@ -12,9 +12,8 @@
 
   ## 这是一个提示
 
-​     真是无聊，折腾啥啊。如果你担心 IP 被墙，建议买个 [搬瓦工 Just My Socks ](https://justmysocks.xyz/buy-justmysocks/)先凑合用着就可以了，**被墙自动换 IP，无须担心 IP 被墙！**Just My Socks 是搬瓦工出品的代理服务，质量可靠，优质 CN2 GIA 线路，并且支持退款，放心无忧。
-
-​     想要搭建 V2Ray，就必须要拥有一台 VPS。
+​     真是无聊，折腾啥啊。如果你担心 IP 被墙，建议买个 [搬瓦工 Just My Socks ](https://www.itblogcn.com/article/1012.html)先凑合用着就可以了，**被墙自动换 IP，无须担心 IP 被墙！**Just My Socks 是搬瓦工出品的代理服务，质量可靠，优质 CN2 GIA 线路，并且支持退款，放心无忧。
+## 不想折腾怎么办？
 
 ​     我们**推荐使用**：[搬瓦工（Bandwagon Host）](https://bwh81.net/aff.php?aff=64104) VPS 来搭建 V2Ray，搬瓦工是一个对中国用户极度友好的 VPS 商家，有香港，CN2 GIA 等线路，支持支付宝付款，当然也是支持退款的！
 
